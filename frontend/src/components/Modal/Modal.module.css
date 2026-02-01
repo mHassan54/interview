@@ -1,0 +1,32 @@
+.overlay {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 0;
+  left: 0;
+  border-color: #0000003e;
+}
+
+.modal {
+  background-color: #fff;
+  width: 70vw;
+  height: 60vh;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+}
+
+.modalHeader {
+  padding: 12px 16px;
+}
+
+.modalBody {
+  padding: 12px 16px;
+}
+
+.modalFooter {
+  padding: 12px 16px;
+}
